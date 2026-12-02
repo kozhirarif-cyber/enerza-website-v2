@@ -1,7 +1,9 @@
 # Enerza Corporation website
 
 Bilingual (English / Arabic) company website. Astro 7 static site, Tailwind CSS 4, TypeScript.
-The current pages are an early setup preview; the enquiry form and CMS are not implemented yet.
+The current public release is in `public-site/`, a static export with English and Arabic pages.
+Contact details use email links; this export does not include an enquiry-form backend or CMS.
+The Astro source in `src/` remains the earlier setup baseline and does not regenerate this export.
 
 ## Requirements
 
@@ -35,7 +37,7 @@ src/i18n/         Locale config and path helpers
 src/styles/       Tailwind import + Direction D design tokens
 tests/unit/       Vitest
 tests/e2e/        Playwright
-docs/             Brief, plan, decisions
+public-site/      Current static release deployed by GitHub Pages
 ```
 
 Secrets go in `.env` (never committed). Production values are set in the hosting dashboard.
@@ -43,5 +45,5 @@ Secrets go in `.env` (never committed). Production values are set in the hosting
 ## GitHub Pages
 
 The `main` branch deploys to GitHub Pages through `.github/workflows/pages.yml`.
-The workflow builds with the repository's project-page base path; local builds
-continue to use the root path.
+The workflow checks the Astro project and publishes `public-site/`; its relative
+asset and page links work under the repository's project-page path.
