@@ -1,0 +1,22 @@
+# dependencies and build output
+node_modules/
+dist/
+.astro/
+
+# environment variables: never commit secrets
+.env
+.env.*
+!.env.example
+
+# test output
+test-results/
+playwright-report/
+coverage/
+
+# OS / editor
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+
+# local tool config (machine-specific paths)
+.claude/

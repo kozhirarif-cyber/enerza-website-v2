@@ -1,0 +1,25 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  locale="en"
+  title="Enerza Corporation — Powering Progress. Enabling Growth."
+  description="Enerza Corporation is an energy company built on reliability, efficiency and quality."
+>
+  <main class="mx-auto max-w-3xl px-6 py-24">
+    <p class="text-sm tracking-widest text-gold-ink uppercase">Setup preview · M0</p>
+    <h1 class="mt-4 font-display text-5xl text-navy">Powering Progress. Enabling Growth.</h1>
+    <p class="mt-6 text-muted">
+      The new Enerza website is being built. This page checks the setup.
+    </p>
+    <a
+      class="mt-8 inline-block text-navy underline"
+      href={`${import.meta.env.BASE_URL}ar/`}
+      hreflang="ar"
+      lang="ar"
+    >
+      العربية
+    </a>
+  </main>
+</BaseLayout>

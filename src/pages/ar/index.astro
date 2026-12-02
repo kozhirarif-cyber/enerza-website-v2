@@ -1,0 +1,23 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  locale="ar"
+  title="إنرزا كوربوريشن — نُحرّك التقدّم. ونُمكّن النمو."
+  description="إنرزا كوربوريشن شركة طاقة قائمة على الموثوقية والكفاءة والجودة."
+>
+  <main class="mx-auto max-w-3xl px-6 py-24">
+    <p class="text-sm text-gold-ink">معاينة الإعداد · M0</p>
+    <h1 class="mt-4 font-display-ar text-5xl text-navy">نُحرّك التقدّم. ونُمكّن النمو.</h1>
+    <p class="mt-6 text-muted">يجري بناء موقع إنرزا الجديد. هذه الصفحة للتحقق من الإعداد.</p>
+    <a
+      class="mt-8 inline-block text-navy underline"
+      href={import.meta.env.BASE_URL}
+      hreflang="en"
+      lang="en"
+    >
+      English
+    </a>
+  </main>
+</BaseLayout>
